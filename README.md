@@ -34,7 +34,7 @@ The repository also includes the training entry, data provider, basic layers, an
 
 ## Hyperparameter Settings
 
-The `Config/` directory provides the main hyperparameter settings for different datasets and prediction lengths.
+The `Configs/` directory provides the main hyperparameter settings for different datasets and prediction lengths.
 
 ## Usage
 
