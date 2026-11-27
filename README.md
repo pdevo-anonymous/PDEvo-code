@@ -10,7 +10,7 @@ PDEvo is designed for long-term time series forecasting. The model captures loca
 
 ```text
 PDEvo/
-├── Config/
+├── Configs/
 ├── data_provider/
 ├── exp/
 ├── layers/
