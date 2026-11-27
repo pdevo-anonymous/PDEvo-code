@@ -1,0 +1,105 @@
+test_PDEvoNet_weather_ftM_sl96_pl96_cycle24_seed2026  
+mse:0.43556642532348633, mae:0.44738301634788513
+
+test_PDEvoNet_weather_ftM_sl96_pl96_cycle24_seed2026  
+mse:0.4360262155532837, mae:0.44575443863868713
+
+test_PDEvoNet_weather_ftM_sl96_pl192_cycle24_seed2026  
+mse:0.49442240595817566, mae:0.4865504801273346
+
+test_PDEvoNet_weather_ftM_sl96_pl336_cycle24_seed2026  
+mse:0.5482973456382751, mae:0.5251004099845886
+
+test_PDEvoNet_weather_ftM_sl96_pl720_cycle24_seed2026  
+mse:0.7113242149353027, mae:0.6227098107337952
+
+ETTh1_96_PDEvoNet_weather_ftM_sl96_pl96_cycle24_seed2026  
+mse:0.4318167269229889, mae:0.4432998597621918
+
+ETTh1_192_PDEvoNet_weather_ftM_sl96_pl192_cycle24_seed2026  
+mse:0.4952504634857178, mae:0.4877215623855591
+
+ETTh1_336_PDEvoNet_weather_ftM_sl96_pl336_cycle24_seed2026  
+mse:0.5445209741592407, mae:0.523023247718811
+
+ETTh1_96_PDEvoNet_weather_ftM_sl96_pl96_cycle24_seed2026  
+mse:0.4327428638935089, mae:0.44431886076927185
+
+ETTh1_192_PDEvoNet_weather_ftM_sl96_pl192_cycle24_seed2026  
+mse:0.4941740930080414, mae:0.4876289963722229
+
+ETTh1_336_PDEvoNet_weather_ftM_sl96_pl336_cycle24_seed2026  
+mse:0.5472183227539062, mae:0.5250897407531738
+
+ETTh1_720_PDEvoNet_weather_ftM_sl96_pl720_cycle24_seed2026  
+mse:0.7007462382316589, mae:0.6179711222648621
+
+Weather_96_PDEvoNet_weather_ftM_sl96_pl96_cycle24_seed2026  
+mse:0.14675883948802948, mae:0.18337592482566833
+
+Weather_192_PDEvoNet_weather_ftM_sl96_pl192_cycle24_seed2026  
+mse:0.19593800604343414, mae:0.23151516914367676
+
+Weather_336_PDEvoNet_weather_ftM_sl96_pl336_cycle24_seed2026  
+mse:0.25446560978889465, mae:0.27633872628211975
+
+Weather_720_PDEvoNet_weather_ftM_sl96_pl720_cycle24_seed2026  
+mse:0.3322335183620453, mae:0.32771191000938416
+
+Solar_96_PDEvoNet_weather_ftM_sl96_pl96_cycle24_seed2026  
+mse:0.18052150309085846, mae:0.19333696365356445
+
+Solar_192_PDEvoNet_weather_ftM_sl96_pl192_cycle24_seed2026  
+mse:0.21242263913154602, mae:0.2160043865442276
+
+Solar_336_PDEvoNet_weather_ftM_sl96_pl336_cycle24_seed2026  
+mse:0.23287302255630493, mae:0.23061586916446686
+
+Solar_720_PDEvoNet_weather_ftM_sl96_pl720_cycle24_seed2026  
+mse:0.24071766436100006, mae:0.23597152531147003
+
+ETTh1_96_PDEvoNet_weather_ftM_sl96_pl96_cycle24_seed2026  
+mse:0.4320632815361023, mae:0.4432295560836792
+
+ETTh1_192_PDEvoNet_weather_ftM_sl96_pl192_cycle24_seed2026  
+mse:0.4941047728061676, mae:0.48707517981529236
+
+ETTh1_336_PDEvoNet_weather_ftM_sl96_pl336_cycle24_seed2026  
+mse:0.5487699508666992, mae:0.525895357131958
+
+ETTh1_720_PDEvoNet_weather_ftM_sl96_pl720_cycle24_seed2026  
+mse:0.6994626522064209, mae:0.6147534251213074
+
+Weather_96_PDEvoNet_weather_ftM_sl96_pl96_cycle24_seed2026  
+mse:0.14684702455997467, mae:0.1834847629070282
+
+ETTh1_96_PDEvoNet_weather_ftM_sl96_pl96_cycle24_seed2026  
+mse:0.431694895029068, mae:0.44330841302871704
+
+ETTh1_192_PDEvoNet_weather_ftM_sl96_pl192_cycle24_seed2026  
+mse:0.49303656816482544, mae:0.4860905706882477
+
+ETTh1_336_PDEvoNet_weather_ftM_sl96_pl336_cycle24_seed2026  
+mse:0.5485464334487915, mae:0.5256937146186829
+
+ETTh1_720_PDEvoNet_weather_ftM_sl96_pl720_cycle24_seed2026  
+mse:0.706689178943634, mae:0.6210916042327881
+
+Weather_96_PDEvoNet_weather_ftM_sl96_pl96_cycle24_seed2026  
+mse:0.1466812789440155, mae:0.1835700124502182
+
+Weather_192_PDEvoNet_weather_ftM_sl96_pl192_cycle24_seed2026  
+mse:0.1956387162208557, mae:0.23149605095386505
+
+Weather_336_PDEvoNet_weather_ftM_sl96_pl336_cycle24_seed2026  
+mse:0.2533240020275116, mae:0.27496328949928284
+
+Weather_720_PDEvoNet_weather_ftM_sl96_pl720_cycle24_seed2026  
+mse:0.3327760398387909, mae:0.3280937969684601
+
+Solar_96_PDEvoNet_weather_ftM_sl96_pl96_cycle24_seed2026  
+mse:0.1811688095331192, mae:0.19449669122695923
+
+Solar_192_PDEvoNet_weather_ftM_sl96_pl192_cycle24_seed2026  
+mse:0.21554502844810486, mae:0.21697409451007843
+
